@@ -1,11 +1,89 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <title>Tarjeta de Presentación - Walter</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Walter Sinche | Tarjeta de Presentación</title>
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <h1>Hola, soy Walter</h1>
-  <p>Mi tarjeta de presentación web ya funciona.</p>
+  <main class="container">
+    <!-- Encabezado / Presentación -->
+    <header class="card hero">
+      <span class="badge">Ingeniería de Sistemas · UNMSM</span>
+      <h1>Walter Sinche</h1>
+      <p class="subtitle">
+        Estudiante de Ingeniería de Sistemas interesado en gestión de proyectos,
+        análisis de negocio y desarrollo de soluciones.
+      </p>
+      <div class="links">
+        <a href="https://github.com/waltersinche" target="_blank" rel="noopener noreferrer" class="btn primary">
+          GitHub
+        </a>
+        <a href="#proyectos" class="btn secondary">Ver trayectoria</a>
+      </div>
+    </header>
+
+    <!-- Habilidades y Herramientas -->
+    <section class="card">
+      <h2>Habilidades y Herramientas</h2>
+      <p class="section-desc">Tecnologías y herramientas que vengo practicando y aplicando.</p>
+      <div class="skills-grid">
+        <div class="skill-item">
+          <h3>Lenguajes y Datos</h3>
+          <p>C++, SQL básico, HTML y CSS</p>
+        </div>
+        <div class="skill-item">
+          <h3>Control de Versiones</h3>
+          <p>Git y GitHub</p>
+        </div>
+        <div class="skill-item">
+          <h3>Organización y Gestión</h3>
+          <p>Notion, Excalidraw y hojas de cálculo</p>
+        </div>
+        <div class="skill-item">
+          <h3>Enfoque</h3>
+          <p>Lógica, análisis, orden y trabajo en equipo</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trayectoria y Proyectos -->
+    <section id="proyectos" class="card">
+      <h2>Trayectoria y Proyectos</h2>
+      <div class="timeline">
+        <article class="timeline-item">
+          <span class="year">2026</span>
+          <h3>Ingreso a Ingeniería de Sistemas (UNMSM)</h3>
+          <p>
+            Preparación constante y logro del ingreso a la Facultad de Ingeniería de
+            Sistemas e Informática, reforzando matemáticas y fundamentos de programación.
+          </p>
+        </article>
+
+        <article class="timeline-item">
+          <span class="year">Proyectos</span>
+          <h3>Prácticas en C++, Lógica y Sistemas</h3>
+          <p>
+            Desarrollo de ejercicios de lógica y control de flujo en C++, organización
+            de datos con SQL y creación de herramientas prácticas como un sistema de reservas.
+          </p>
+        </article>
+
+        <article class="timeline-item">
+          <span class="year">Experiencia</span>
+          <h3>Tutorías y Gestión Operativa</h3>
+          <p>
+            Apoyo en resolución de problemas matemáticos y experiencia previa en control de
+            inventario, orden de productos y atención al cliente.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>Hecho con HTML y CSS · Publicado en GitHub Pages</p>
+    </footer>
+  </main>
 </body>
 </html>
