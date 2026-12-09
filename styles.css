@@ -1,7 +1,7 @@
 /* Variables de color y estilo */
 :root {
   --bg: #0b1120;
-  --card-bg: rgba(17, 24, 39, 0.88);
+  --card-bg: rgba(17, 24, 39, 0.9);
   --card-border: #1f2937;
   --text: #f8fafc;
   --muted: #94a3b8;
@@ -9,7 +9,9 @@
   --accent-dark: #0284c7;
 }
 
-* {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
@@ -25,6 +27,7 @@ body {
   color: var(--text);
   line-height: 1.6;
   padding: 2rem 1rem;
+  min-height: 100vh;
   overflow-x: hidden;
 }
 
@@ -44,7 +47,7 @@ body {
   left: 1.25rem;
   top: 50%;
   transform: translateY(-50%);
-  z-index: 10;
+  z-index: 999;
   display: flex;
   flex-direction: column;
   gap: 0.65rem;
@@ -53,7 +56,7 @@ body {
   padding: 0.6rem;
   border-radius: 16px;
   backdrop-filter: blur(8px);
-  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.45);
 }
 
 .dock-item {
@@ -64,7 +67,7 @@ body {
   width: 42px;
   height: 42px;
   color: var(--muted);
-  background-color: rgba(15, 23, 42, 0.75);
+  background-color: rgba(15, 23, 42, 0.8);
   border: 1px solid transparent;
   border-radius: 12px;
   text-decoration: none;
@@ -74,12 +77,13 @@ body {
 .dock-item .icon {
   width: 20px;
   height: 20px;
+  flex-shrink: 0;
 }
 
 .dock-item:hover {
   color: var(--accent);
   border-color: var(--accent);
-  background-color: rgba(56, 189, 248, 0.12);
+  background-color: rgba(56, 189, 248, 0.14);
   transform: translateX(3px) scale(1.06);
 }
 
@@ -106,6 +110,7 @@ body {
   transform: translateX(0);
 }
 
+/* Contenedor principal */
 .container {
   position: relative;
   z-index: 1;
@@ -279,7 +284,7 @@ h2 {
   padding-top: 0.5rem;
 }
 
-/* En tablets/celulares pasa abajo como barra horizontal */
+/* En pantallas menores a 960px pasa abajo como barra horizontal */
 @media (max-width: 960px) {
   body {
     padding-bottom: 5.5rem;
