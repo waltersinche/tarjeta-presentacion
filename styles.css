@@ -38,6 +38,74 @@ body {
   pointer-events: none;
 }
 
+/* Barra lateral de redes (Dock) */
+.social-dock {
+  position: fixed;
+  left: 1.25rem;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  background-color: var(--card-bg);
+  border: 1px solid var(--card-border);
+  padding: 0.6rem;
+  border-radius: 16px;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+}
+
+.dock-item {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  color: var(--muted);
+  background-color: rgba(15, 23, 42, 0.75);
+  border: 1px solid transparent;
+  border-radius: 12px;
+  text-decoration: none;
+  transition: transform 0.2s ease, color 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.dock-item .icon {
+  width: 20px;
+  height: 20px;
+}
+
+.dock-item:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+  background-color: rgba(56, 189, 248, 0.12);
+  transform: translateX(3px) scale(1.06);
+}
+
+/* Etiqueta flotante al pasar el mouse */
+.dock-label {
+  position: absolute;
+  left: 54px;
+  background-color: var(--card-bg);
+  color: var(--text);
+  border: 1px solid var(--card-border);
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 0.25rem 0.65rem;
+  border-radius: 8px;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateX(-6px);
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.dock-item:hover .dock-label {
+  opacity: 1;
+  transform: translateX(0);
+}
+
 .container {
   position: relative;
   z-index: 1;
@@ -95,6 +163,9 @@ h1 {
 }
 
 .btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
   text-decoration: none;
   font-size: 0.92rem;
   font-weight: 600;
@@ -125,6 +196,12 @@ h1 {
 
 .btn.secondary:hover {
   border-color: var(--accent);
+}
+
+.icon {
+  width: 17px;
+  height: 17px;
+  flex-shrink: 0;
 }
 
 /* Secciones */
@@ -202,6 +279,30 @@ h2 {
   padding-top: 0.5rem;
 }
 
+/* En tablets/celulares pasa abajo como barra horizontal */
+@media (max-width: 960px) {
+  body {
+    padding-bottom: 5.5rem;
+  }
+
+  .social-dock {
+    left: 50%;
+    top: auto;
+    bottom: 1rem;
+    transform: translateX(-50%);
+    flex-direction: row;
+    padding: 0.5rem 0.75rem;
+  }
+
+  .dock-item:hover {
+    transform: translateY(-3px) scale(1.06);
+  }
+
+  .dock-label {
+    display: none;
+  }
+}
+
 /* Adaptable a pantallas pequeñas */
 @media (max-width: 600px) {
   h1 {
@@ -211,21 +312,4 @@ h2 {
   .skills-grid {
     grid-template-columns: 1fr;
   }
-}
-.btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.45rem;
-  text-decoration: none;
-  font-size: 0.92rem;
-  font-weight: 600;
-  padding: 0.6rem 1.15rem;
-  border-radius: 10px;
-  transition: transform 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
-}
-
-.icon {
-  width: 17px;
-  height: 17px;
-  flex-shrink: 0;
 }
