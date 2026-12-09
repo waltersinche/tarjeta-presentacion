@@ -45,7 +45,7 @@ class Particle {
   draw() {
     ctx.beginPath();
     ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
-    ctx.fillStyle = "rgba(56, 189, 248, 0.65)";
+    ctx.fillStyle = "rgba(216, 180, 130, 0.55)";
     ctx.fill();
   }
 }
@@ -66,7 +66,7 @@ function connectParticles() {
 
       if (distance < 115) {
         const opacity = (1 - distance / 115) * 0.25;
-        ctx.strokeStyle = `rgba(56, 189, 248, ${opacity})`;
+        ctx.strokeStyle = `rgba(216, 180, 130, ${opacity})`;
         ctx.lineWidth = 1;
         ctx.beginPath();
         ctx.moveTo(particles[i].x, particles[i].y);
