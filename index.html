@@ -9,105 +9,151 @@
 <body>
   <canvas id="particles-bg" aria-hidden="true"></canvas>
 
-  <!-- Barra lateral de redes sociales -->
-  <aside class="social-dock" aria-label="Redes sociales">
-    <a href="https://github.com/waltersinche" target="_blank" rel="noopener noreferrer" class="dock-item" title="GitHub" aria-label="GitHub">
-      <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-        <path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.21.09 1.85 1.24 1.85 1.24 1.07 1.84 2.81 1.31 3.5 1 .11-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58C20.56 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/>
-      </svg>
-      <span class="dock-label">GitHub</span>
-    </a>
+  <!-- Barra lateral estrecha tipo barra de tareas -->
+  <aside class="sidebar" aria-label="Navegación y redes sociales">
+    <div class="sidebar-top">
+      <a href="#inicio" class="brand" aria-label="Inicio">
+        <span>WS</span>
+        <span class="nav-tooltip">Inicio</span>
+      </a>
 
-    <a href="https://www.instagram.com/coolwalt._a/" target="_blank" rel="noopener noreferrer" class="dock-item" title="Instagram" aria-label="Instagram">
-      <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-        <path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 1.5A4.25 4.25 0 0 0 3.5 7.75v8.5A4.25 4.25 0 0 0 7.75 20.5h8.5a4.25 4.25 0 0 0 4.25-4.25v-8.5A4.25 4.25 0 0 0 16.25 3.5h-8.5zm8.88 2.25a1.12 1.12 0 1 1 0 2.24 1.12 1.12 0 0 1 0-2.24zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 1.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7z"/>
-      </svg>
-      <span class="dock-label">Instagram</span>
-    </a>
+      <nav class="nav-links" aria-label="Secciones principales">
+        <a href="#inicio" class="nav-item active" aria-label="Inicio">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-9.5z"/>
+          </svg>
+          <span class="nav-tooltip">Inicio</span>
+        </a>
 
-    <a href="https://www.youtube.com/@coolwalt._a" target="_blank" rel="noopener noreferrer" class="dock-item" title="YouTube" aria-label="YouTube">
-      <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-        <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/>
-      </svg>
-      <span class="dock-label">YouTube</span>
-    </a>
+        <a href="#proyectos" class="nav-item" aria-label="Proyectos">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="7" width="20" height="14" rx="2"/>
+            <path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/>
+          </svg>
+          <span class="nav-tooltip">Proyectos</span>
+        </a>
+
+        <a href="#conoceme" class="nav-item" aria-label="Conóceme">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="8" r="4"/>
+            <path d="M4 20c0-3.3 3.6-6 8-6s8 2.7 8 6"/>
+          </svg>
+          <span class="nav-tooltip">Conóceme</span>
+        </a>
+      </nav>
+    </div>
+
+    <div class="sidebar-bottom">
+      <div class="sidebar-divider" aria-hidden="true"></div>
+
+      <div class="sidebar-socials" aria-label="Redes sociales y GitHub">
+        <a href="https://github.com/waltersinche" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub">
+          <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.21.09 1.85 1.24 1.85 1.24 1.07 1.84 2.81 1.31 3.5 1 .11-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58C20.56 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/>
+          </svg>
+          <span class="nav-tooltip">GitHub</span>
+        </a>
+
+        <a href="https://www.instagram.com/coolwalt._a/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Instagram">
+          <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 1.5A4.25 4.25 0 0 0 3.5 7.75v8.5A4.25 4.25 0 0 0 7.75 20.5h8.5a4.25 4.25 0 0 0 4.25-4.25v-8.5A4.25 4.25 0 0 0 16.25 3.5h-8.5zm8.88 2.25a1.12 1.12 0 1 1 0 2.24 1.12 1.12 0 0 1 0-2.24zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 1.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7z"/>
+          </svg>
+          <span class="nav-tooltip">Instagram</span>
+        </a>
+
+        <a href="https://www.youtube.com/@coolwalt._a" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="YouTube">
+          <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/>
+          </svg>
+          <span class="nav-tooltip">YouTube</span>
+        </a>
+      </div>
+    </div>
   </aside>
 
-  <main class="container">
-    <!-- Encabezado / Presentación -->
-    <header class="card hero">
-      <span class="badge">Ingeniería de Sistemas · UNMSM</span>
-      <h1>Walter Sinche</h1>
-      <p class="subtitle">
-        Estudiante de Ingeniería de Sistemas interesado en gestión de proyectos,
-        análisis de negocio y desarrollo de soluciones.
-      </p>
-      <div class="links">
-        <a href="#proyectos" class="btn secondary">Ver trayectoria</a>
-      </div>
-    </header>
-
-    <!-- Habilidades y Herramientas -->
-    <section class="card">
-      <h2>Habilidades y Herramientas</h2>
-      <p class="section-desc">Tecnologías y herramientas que vengo practicando y aplicando.</p>
-      <div class="skills-grid">
-        <div class="skill-item">
-          <h3>Lenguajes y Datos</h3>
-          <p>C++, SQL básico, HTML y CSS</p>
+  <!-- Contenido principal -->
+  <div class="page-wrapper">
+    <main class="container">
+      <!-- Inicio / Presentación -->
+      <header id="inicio" class="card hero">
+        <span class="badge">Ingeniería de Sistemas · UNMSM</span>
+        <h1>Walter Sinche</h1>
+        <p class="subtitle">
+          Estudiante de Ingeniería de Sistemas interesado en gestión de proyectos,
+          análisis de negocio y desarrollo de soluciones.
+        </p>
+        <div class="links">
+          <a href="#proyectos" class="btn secondary">Ver proyectos</a>
+          <a href="#conoceme" class="btn secondary">Conóceme</a>
         </div>
-        <div class="skill-item">
-          <h3>Control de Versiones</h3>
-          <p>Git y GitHub</p>
+      </header>
+
+      <!-- Proyectos y Trayectoria -->
+      <section id="proyectos" class="card">
+        <h2>Proyectos y Trayectoria</h2>
+        <p class="section-desc">Avances, prácticas y experiencias en las que vengo trabajando.</p>
+        <div class="timeline">
+          <article class="timeline-item">
+            <span class="year">2026</span>
+            <h3>Ingreso a Ingeniería de Sistemas (UNMSM)</h3>
+            <p>
+              Preparación constante y logro del ingreso a la Facultad de Ingeniería de
+              Sistemas e Informática, reforzando matemáticas y fundamentos de programación.
+            </p>
+          </article>
+
+          <article class="timeline-item">
+            <span class="year">Proyectos</span>
+            <h3>Prácticas en C++, Lógica y Sistemas</h3>
+            <p>
+              Desarrollo de ejercicios de lógica y control de flujo en C++, organización
+              de datos con SQL y creación de herramientas prácticas como un sistema de reservas.
+            </p>
+          </article>
+
+          <article class="timeline-item">
+            <span class="year">Experiencia</span>
+            <h3>Tutorías y Gestión Operativa</h3>
+            <p>
+              Apoyo en resolución de problemas matemáticos y experiencia previa en control de
+              inventario, orden de productos y atención al cliente.
+            </p>
+          </article>
         </div>
-        <div class="skill-item">
-          <h3>Organización y Gestión</h3>
-          <p>Notion, Excalidraw y hojas de cálculo</p>
+      </section>
+
+      <!-- Conóceme / Habilidades -->
+      <section id="conoceme" class="card">
+        <h2>Conóceme</h2>
+        <p class="section-desc">
+          Me gusta estructurar ideas, analizar procesos y convertir problemas cotidianos
+          en soluciones ordenadas.
+        </p>
+        <div class="skills-grid">
+          <div class="skill-item">
+            <h3>Lenguajes y Datos</h3>
+            <p>C++, SQL básico, HTML y CSS</p>
+          </div>
+          <div class="skill-item">
+            <h3>Control de Versiones</h3>
+            <p>Git y GitHub</p>
+          </div>
+          <div class="skill-item">
+            <h3>Organización y Gestión</h3>
+            <p>Notion, Excalidraw y hojas de cálculo</p>
+          </div>
+          <div class="skill-item">
+            <h3>Enfoque</h3>
+            <p>Lógica, análisis, orden y trabajo en equipo</p>
+          </div>
         </div>
-        <div class="skill-item">
-          <h3>Enfoque</h3>
-          <p>Lógica, análisis, orden y trabajo en equipo</p>
-        </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- Trayectoria y Proyectos -->
-    <section id="proyectos" class="card">
-      <h2>Trayectoria y Proyectos</h2>
-      <div class="timeline">
-        <article class="timeline-item">
-          <span class="year">2026</span>
-          <h3>Ingreso a Ingeniería de Sistemas (UNMSM)</h3>
-          <p>
-            Preparación constante y logro del ingreso a la Facultad de Ingeniería de
-            Sistemas e Informática, reforzando matemáticas y fundamentos de programación.
-          </p>
-        </article>
-
-        <article class="timeline-item">
-          <span class="year">Proyectos</span>
-          <h3>Prácticas en C++, Lógica y Sistemas</h3>
-          <p>
-            Desarrollo de ejercicios de lógica y control de flujo en C++, organización
-            de datos con SQL y creación de herramientas prácticas como un sistema de reservas.
-          </p>
-        </article>
-
-        <article class="timeline-item">
-          <span class="year">Experiencia</span>
-          <h3>Tutorías y Gestión Operativa</h3>
-          <p>
-            Apoyo en resolución de problemas matemáticos y experiencia previa en control de
-            inventario, orden de productos y atención al cliente.
-          </p>
-        </article>
-      </div>
-    </section>
-
-    <footer class="footer">
-      <p>Hecho con HTML, CSS y JavaScript · Publicado en GitHub Pages</p>
-    </footer>
-  </main>
+      <footer class="footer">
+        <p>Hecho con HTML, CSS y JavaScript · Publicado en GitHub Pages</p>
+      </footer>
+    </main>
+  </div>
 
   <script src="script.js"></script>
 </body>

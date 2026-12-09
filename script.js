@@ -107,3 +107,20 @@ window.addEventListener("resize", () => {
 
 initParticles();
 animate();
+const sections = document.querySelectorAll("header[id], section[id]");
+const navItems = document.querySelectorAll(".nav-item");
+
+window.addEventListener("scroll", () => {
+  let currentId = "inicio";
+
+  sections.forEach((section) => {
+    const top = section.offsetTop - 120;
+    if (window.scrollY >= top) {
+      currentId = section.getAttribute("id");
+    }
+  });
+
+  navItems.forEach((item) => {
+    item.classList.toggle("active", item.getAttribute("href") === `#${currentId}`);
+  });
+});
